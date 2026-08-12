@@ -1,0 +1,22 @@
+.availability { max-width: 760px; }
+.settings-head { display:flex; justify-content:space-between; align-items:flex-start; border-bottom:1px solid var(--line); padding-bottom:18px; }
+.settings-head h2, .settings-head p { margin:0; }
+.settings-head p { font-size:11px; color:var(--muted); margin-top:5px; }
+.saved { display:flex; align-items:center; gap:5px; background:var(--soft); color:var(--accent); border-radius:99px; padding:6px 10px; font-size:10px; font-weight:bold; }
+.availability form { padding-top:20px; }
+.availability fieldset { border:0; padding:0; margin:0; }
+.availability legend, .form-grid label > span { display:block; font-size:10px; font-weight:bold; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px; }
+.day-picker { display:grid; grid-template-columns:repeat(7,1fr); gap:7px; }
+.day-picker label { border:1px solid var(--line); border-radius:8px; padding:10px 5px; text-align:center; cursor:pointer; font-size:11px; }
+.day-picker label.selected { border-color:var(--accent); background:var(--soft); color:var(--accent); font-weight:bold; }
+.day-picker input { position:absolute; opacity:0; pointer-events:none; }
+.form-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px; }
+.form-grid input, .form-grid select { width:100%; border:1px solid var(--line); border-radius:7px; background:white; padding:10px; color:var(--ink); }
+.settings-actions { display:flex; gap:8px; margin-top:20px; }
+.settings-actions button { background:var(--accent); color:white; border:0; border-radius:7px; padding:10px 13px; font-size:11px; font-weight:bold; cursor:pointer; }
+.settings-actions button:disabled { opacity:.4; cursor:not-allowed; }
+.form-error { color:#9b3131; font-size:11px; margin:9px 0 0; }
+.availability-preview { display:flex; gap:11px; align-items:flex-start; background:var(--soft); border-radius:9px; padding:14px; margin-top:22px; color:var(--accent); }
+.availability-preview b { font-size:11px; }
+.availability-preview p { font-size:11px; margin:4px 0 0; line-height:1.4; }
+@media (max-width:800px) { .day-picker { grid-template-columns:repeat(4,1fr); } .form-grid { grid-template-columns:1fr; } .settings-head { gap:12px; flex-direction:column; } }
